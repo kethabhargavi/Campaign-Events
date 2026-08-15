@@ -1,0 +1,15 @@
+# Go build output
+*.exe
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
